@@ -1,0 +1,28 @@
+.details {
+  padding: 0.25rem;
+}
+
+.button {
+  color: black;
+  background-color: white;
+  padding: 0.25rem;
+  font-size: large;
+  font-family: sans-serif;
+}
+
+.id {
+  font-size: larger;
+  font-weight: bold;
+  padding: 1rem;
+}
+
+.title {
+  font-size: larger;
+  font-weight: bold;
+  padding: 1rem;
+}
+
+.description {
+  padding: 1rem;
+  font-size: larger;
+}

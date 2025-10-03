@@ -1,0 +1,19 @@
+.episodes ul {
+  display: grid;
+  gap: 1ch;
+
+  list-style-type: none;
+  padding: 0.25rem;
+}
+
+.episodes li {
+  padding: 1ch;
+  border: 1px solid #ccc;
+  font-family: sans-serif;
+  font-size: larger;
+}
+
+.episodes li:hover {
+  cursor: pointer;
+  font-style: italic;
+}
